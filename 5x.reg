@@ -1,0 +1,237 @@
+﻿Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Control Panel\Mouse]
+@=""
+"ActiveWindowTracking"=dword:00000000
+"Beep"="No"
+"DoubleClickHeight"="3,5"
+"DoubleClickSpeed"="600"
+"DoubleClickWidth"="3,5"
+"ExtendedSounds"="No"
+"MouseHoverHeight"="5"
+"MouseHoverTime"="30"
+"MouseHoverWidth"="4"
+"MouseSensitivity"="10"
+"MouseSpeed"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseTrails"="50"
+"SnapToDefaultButton"="0"
+"SwapMouseButtons"="0"
+"Beep2"="No"
+"DoubleClickHeight2"="0,7"
+"DoubleClickSpeed2"="0,5"
+"DoubleClickWidth2"="0,6"
+"ExtendedSounds2"="No"
+"MouseSpeed2"="0"
+"MouseThreshold12"="0"
+"MouseThreshold22"="0"
+"MouseCP"="55"
+"MouseCL"="55"
+"Mousetrack"="908"
+"Mousecrib"="10"
+"Mousecontrolusb"="1"
+"MouseTK"="810"
+"MouseGrab"="908"
+"MouseStickOn"="10"
+"DockTargetMouseDragOutWidth"="1"
+"DockTargetMouseSideMoveWidth"="1"
+"DockTargetMouseWidth"="1"
+"DockTargetPenDragOutWidth"="1"
+"DockTargetPenSideMoveWidth"="1"
+"DockTargetPenWidth"="1"
+"MouseFix"="yes"
+"FixMouse"="yes"
+"MouseSensitivity2"="10"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	16,8C,0F,00,00,00,00,00,\
+	2C,60,1E,00,00,00,00,00,\
+	12,14,2E,00,00,00,00,00,\
+	50,3c,3D,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F5,FF,A7,00,00,00,00,00,\
+	c4,FF,cC,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00
+
+[HKEY_USERS\.DEFAULT\Control Panel\Mouse]
+@=""
+"Mousetrack"="908"
+"ActiveWindowTracking"=dword:00000000
+"Beep"="No"
+"DoubleClickHeight"="6"
+"DoubleClickHeight2"="0,7"
+"DoubleClickSpeed"="600"
+"DoubleClickWidth"="6"
+"DoubleClickWidth2"="0,6"
+"ExtendedSounds"="No"
+"ExtendedSounds2"="No"
+"MouseHoverHeight"="4,5"
+"MouseHoverTime"="0"
+"MouseHoverWidth"="5"
+"MouseSensitivity"="10"
+"MouseSensitivity2"="10"
+"MouseSpeed"="0"
+"MouseSpeed2"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseTrails"="0"
+"SnapToDefaultButton"="0"
+"SwapMouseButtons"="0"
+"MouseThreshold12"="0"
+"MouseThreshold22"="0"
+"Beep2"="No"
+"DoubleClickSpeed2"="0,5"
+"MouseCP"="55"
+"MouseCL"="55"
+"Mousecrib"="10"
+"Mousecontrolusb"="10"
+"MouseTK"="810"
+"MouseGrab"="908"
+"MouseStickOn"="9"
+"DockTargetMouseDragOutWidth"="11"
+"DockTargetMouseSideMoveWidth"="11"
+"DockTargetMouseWidth"="11"
+"DockTargetPenDragOutWidth"="11"
+"DockTargetPenSideMoveWidth"="11"
+"DockTargetPenWidth"="11"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	16,8C,0F,00,00,00,00,00,\
+	2C,60,1E,00,00,00,00,00,\
+	12,14,2E,00,00,00,00,00,\
+	50,3c,3D,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F5,FF,A7,00,00,00,00,00,\
+	c4,FF,cC,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00
+
+[HKEY_USERS\S-1-5-18\Control Panel\Mouse]
+@=""
+"MouseSensitivity"="10"
+"MouseSpeed"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseSensitivity2"="10"
+"MouseSpeed2"="0"
+"MouseTrails"="0"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	16,8C,0F,00,00,00,00,00,\
+	2C,60,1E,00,00,00,00,00,\
+	12,14,2E,00,00,00,00,00,\
+	50,3c,3D,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F5,FF,A7,00,00,00,00,00,\
+	c4,FF,cC,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00
+
+[HKEY_USERS\S-1-5-19\Control Panel\Mouse]
+@=""
+"MouseSensitivity"="10"
+"MouseSpeed"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseSensitivity2"="10"
+"MouseSpeed2"="0"
+"MouseTrails"="0"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	16,8C,0F,00,00,00,00,00,\
+	2C,60,1E,00,00,00,00,00,\
+	12,14,2E,00,00,00,00,00,\
+	50,3c,3D,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F5,FF,A7,00,00,00,00,00,\
+	c4,FF,cC,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00
+
+[HKEY_USERS\S-1-5-20\Control Panel\Mouse]
+@=""
+"MouseSensitivity"="10"
+"MouseSpeed"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseSensitivity2"="10"
+"MouseSpeed2"="0"
+"MouseTrails"="0"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	16,8C,0F,00,00,00,00,00,\
+	2C,60,1E,00,00,00,00,00,\
+	12,14,2E,00,00,00,00,00,\
+	50,3c,3D,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F5,FF,A7,00,00,00,00,00,\
+	c4,FF,cC,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00

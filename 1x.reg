@@ -1,0 +1,244 @@
+﻿Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Control Panel\Mouse]
+@=""
+"ActiveWindowTracking"=dword:00000001
+"Beep"="No"
+"DoubleClickHeight"="3,9"
+"DoubleClickSpeed"="380"
+"DoubleClickWidth"="3"
+"ExtendedSounds"="No"
+"MouseHoverHeight"="0,48"
+"MouseHoverTime"="1"
+"MouseHoverWidth"="2"
+"MouseSensitivity"="8"
+"MouseSpeed"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseTrails"="2"
+"SnapToDefaultButton"="0"
+"SwapMouseButtons"="0"
+"MouseSensitivity2"="8"
+"Mousetrack"="908"
+"DoubleClickWidth2"="0,3"
+"ExtendedSounds2"="No"
+"MouseSpeed2"="0"
+"MouseThreshold12"="0"
+"MouseThreshold22"="0"
+"Beep2"="No"
+"DoubleClickSpeed2"="0,27"
+"MouseCP"="55"
+"MouseCL"="55"
+"Mousecrib"="10"
+"Mousecontrolusb"="1"
+"MouseTK"="810"
+"MouseGrab"="100"
+"MouseStickOn"="10"
+"DockTargetMouseDragOutWidth"="110"
+"DockTargetMouseSideMoveWidth"="100"
+"DockTargetMouseWidth"="100"
+"DockTargetPenDragOutWidth"="100"
+"DockTargetPenSideMoveWidth"="100"
+"DockTargetPenWidth"="100"
+"MouseHoverHeight2"="0,5"
+"MouseHoverWidth2"="0,5"
+"MouseHoverTime2"="0,9"
+"DockTargetMouse"="100"
+"DockTargetMouse2"="100"
+"Mousecontrolsb"="10"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	BF,CC,0C,00,00,00,00,00,\
+	7E,99,19,00,00,00,00,00,\
+	3D,66,26,00,00,00,00,00,\
+	FC,32,33,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F7,FF,A7,00,00,00,00,00,\
+	F4,FF,DF,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00
+
+[HKEY_USERS\.DEFAULT\Control Panel\Mouse]
+@=""
+"ActiveWindowTracking"=dword:00000001
+"Beep"="No"
+"DoubleClickHeight"="3"
+"MouseHoverTime"="0"
+"MouseHoverWidth"="9"
+"MouseSensitivity"="8"
+"MouseSensitivity2"="8"
+"MouseSpeed"="0"
+"MouseSpeed2"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseTrails"="1"
+"DoubleClickSpeed2"="0,17"
+"DoubleClickWidth2"="0,3"
+"DoubleClickHeight2"="0,9"
+"DoubleClickSpeed"="760"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	BF,CC,0C,00,00,00,00,00,\
+	7E,99,19,00,00,00,00,00,\
+	3D,66,26,00,00,00,00,00,\
+	FC,32,33,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F7,FF,A7,00,00,00,00,00,\
+	F4,FF,DF,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00
+
+[HKEY_USERS\S-1-5-18\Control Panel\Mouse]
+@=""
+"ActiveWindowTracking"=dword:00000001
+"Beep"="No"
+"DoubleClickHeight"="3"
+"MouseHoverTime"="0"
+"MouseHoverWidth"="9"
+"MouseSensitivity"="8"
+"MouseSensitivity2"="8"
+"MouseSpeed"="0"
+"MouseSpeed2"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseTrails"="1"
+"DoubleClickSpeed2"="0,17"
+"DoubleClickWidth2"="0,3"
+"DoubleClickHeight2"="0,9"
+"DoubleClickSpeed"="760"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	BF,CC,0C,00,00,00,00,00,\
+	7E,99,19,00,00,00,00,00,\
+	3D,66,26,00,00,00,00,00,\
+	FC,32,33,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F7,FF,A7,00,00,00,00,00,\
+	F4,FF,DF,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00
+
+[HKEY_USERS\S-1-5-19\Control Panel\Mouse]
+@=""
+"ActiveWindowTracking"=dword:00000001
+"Beep"="No"
+"DoubleClickHeight"="3"
+"MouseHoverTime"="0"
+"MouseHoverWidth"="9"
+"MouseSensitivity"="8"
+"MouseSensitivity2"="8"
+"MouseSpeed"="0"
+"MouseSpeed2"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseTrails"="1"
+"DoubleClickSpeed2"="0,17"
+"DoubleClickWidth2"="0,3"
+"DoubleClickHeight2"="0,9"
+"DoubleClickSpeed"="760"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	BF,CC,0C,00,00,00,00,00,\
+	7E,99,19,00,00,00,00,00,\
+	3D,66,26,00,00,00,00,00,\
+	FC,32,33,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F7,FF,A7,00,00,00,00,00,\
+	F4,FF,DF,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00
+
+[HKEY_USERS\S-1-5-20\Control Panel\Mouse]
+@=""
+"ActiveWindowTracking"=dword:00000001
+"Beep"="No"
+"DoubleClickHeight"="3"
+"MouseHoverTime"="0"
+"MouseHoverWidth"="9"
+"MouseSensitivity"="8"
+"MouseSensitivity2"="8"
+"MouseSpeed"="0"
+"MouseSpeed2"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseTrails"="1"
+"DoubleClickSpeed2"="0,17"
+"DoubleClickWidth2"="0,3"
+"DoubleClickHeight2"="0,9"
+"DoubleClickSpeed"="760"
+"SmoothMouseXCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	BF,CC,0C,00,00,00,00,00,\
+	7E,99,19,00,00,00,00,00,\
+	3D,66,26,00,00,00,00,00,\
+	FC,32,33,00,00,00,00,00
+"SmoothMouseYCurve"=hex:\
+	00,00,00,00,00,00,00,00,\
+	FD,FF,37,00,00,00,00,00,\
+	FA,FF,6F,00,00,00,00,00,\
+	F7,FF,A7,00,00,00,00,00,\
+	F4,FF,DF,00,00,00,00,00
+"SmoothMouseXCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	5C,3D,0A,00,00,00,00,00,\
+	B8,7A,14,00,00,00,00,00,\
+	14,B8,1E,00,00,00,00,00,\
+	70,F5,28,00,00,00,00,00
+"SmoothMouseYCurve2"=hex:\
+	00,00,00,00,00,00,00,00,\
+	00,00,38,00,00,00,00,00,\
+	00,00,70,00,00,00,00,00,\
+	00,00,A8,00,00,00,00,00,\
+	00,00,E0,00,00,00,00,00
